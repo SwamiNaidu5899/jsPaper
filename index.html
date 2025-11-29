@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript Exam</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: #f0f4f8;
+        color: #2c3e50;
+        padding: 30px 20px;
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 32px;
+        color: #1b4f72;
+        margin-bottom: 15px;
+    }
+
+    h2 {
+        color: #154360;
+        font-size: 24px;
+        margin-top: 30px;
+        margin-bottom: 10px;
+        text-align: center;
+        border-bottom: 2px solid #2980b9;
+        padding-bottom: 5px;
+    }
+
+    .section {
+        background: #fff;
+        padding: 20px 25px;
+        margin-bottom: 25px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    ol {
+        padding-left: 0;
+        counter-reset: question;
+    }
+
+    li {
+        margin-bottom: 15px;
+        font-size: 16px;
+        list-style: none;
+    }
+
+    li::before {
+        counter-increment: question;
+        content: counter(question) ". ";
+        font-weight: bold;
+    }
+
+    .mcq-options {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 5px;
+        gap: 40px;
+    }
+
+    .mcq-options span {
+        width: 200px;
+        text-align: left;
+        display: block;
+        font-size: 15px;
+    }
+
+    .print-btn {
+        display: block;
+        margin: 20px auto 30px auto;
+        background-color: #2980b9;
+        color: #fff;
+        border: none;
+        padding: 12px 25px;
+        font-size: 16px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .print-btn:hover {
+        background-color: #1c5980;
+    }
+
+    @media print {
+        body {
+            background: #fff;
+            color: #000;
+            font-size: 12pt;
+        }
+        .print-btn { display: none; }
+        .section {
+            box-shadow: none;
+            border: none;
+            margin: 0;
+            padding: 0;
+            page-break-inside: avoid;
+        }
+        .mcq-options {
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+    }
+</style>
+</head>
+<body>
+<div class="section">
+<h2>SECTION A — Multiple Choice Questions (30)</h2>
+<ol>
+<li>
+Which keyword declares a block-scoped variable?<br>
+<div class="mcq-options">
+<span>A) var</span>
+<span>B) let</span>
+<span>C) const</span>
+<span>D) constant</span>
+</div>
+</li>
+<li>
+typeof [] returns:<br>
+<div class="mcq-options">
+<span>A) array</span>
+<span>B) object</span>
+<span>C) undefined</span>
+<span>D) null</span>
+</div>
+</li>
+<li>
+Which operator is used for optional chaining?<br>
+<div class="mcq-options">
+<span>A) ?.</span>
+<span>B) ??</span>
+<span>C) ||</span>
+<span>D) &&</span>
+</div>
+</li>
+<li>
+Which array method returns a new array?<br>
+<div class="mcq-options">
+<span>A) map()</span>
+<span>B) forEach()</span>
+<span>C) push()</span>
+<span>D) pop()</span>
+</div>
+</li>
+<li>
+Which loop iterates over object keys?<br>
+<div class="mcq-options">
+<span>A) for</span>
+<span>B) for..in</span>
+<span>C) for..of</span>
+<span>D) while</span>
+</div>
+</li>
+<li>
+What does nullish coalescing operator (??) do?<br>
+<div class="mcq-options">
+<span>A) Returns right-hand if left is null or undefined</span>
+<span>B) Returns left-hand if left is null</span>
+<span>C) Always returns left</span>
+<span>D) Always returns right</span>
+</div>
+</li>
+<li>
+short-circuit evaluation using && executes:<br>
+<div class="mcq-options">
+<span>A) right only if left is true</span>
+<span>B) right only if left is false</span>
+<span>C) both always</span>
+<span>D) neither</span>
+</div>
+</li>
+<li>
+Which array method modifies original array?<br>
+<div class="mcq-options">
+<span>A) push()</span>
+<span>B) map()</span>
+<span>C) filter()</span>
+<span>D) slice()</span>
+</div>
+</li>
+<li>
+Which array method adds element at the start?<br>
+<div class="mcq-options">
+<span>A) push()</span>
+<span>B) unshift()</span>
+<span>C) pop()</span>
+<span>D) shift()</span>
+</div>
+</li>
+<li>
+Which method removes last element of array?<br>
+<div class="mcq-options">
+<span>A) pop()</span>
+<span>B) shift()</span>
+<span>C) slice()</span>
+<span>D) splice()</span>
+</div>
+</li>
+<li>
+findIndex() returns:<br>
+<div class="mcq-options">
+<span>A) element</span>
+<span>B) index of first match</span>
+<span>C) last index</span>
+<span>D) array of indices</span>
+</div>
+</li>
+<li>
+Which method is used to flatten nested arrays?<br>
+<div class="mcq-options">
+<span>A) flat()</span>
+<span>B) flatten()</span>
+<span>C) map()</span>
+<span>D) reduce()</span>
+</div>
+</li>
+<li>
+Which array method executes a function for each element?<br>
+<div class="mcq-options">
+<span>A) forEach()</span>
+<span>B) map()</span>
+<span>C) reduce()</span>
+<span>D) filter()</span>
+</div>
+</li>
+<li>
+Which operator checks strict equality?<br>
+<div class="mcq-options">
+<span>A) ==</span>
+<span>B) ===</span>
+<span>C) !=</span>
+<span>D) =</span>
+</div>
+</li>
+<li>
+Spread operator syntax is:<br>
+<div class="mcq-options">
+<span>A) ...array</span>
+<span>B) ..array</span>
+<span>C) array...</span>
+<span>D) array..</span>
+</div>
+</li>
+<li>
+Rest operator syntax in function is:<br>
+<div class="mcq-options">
+<span>A) ...args</span>
+<span>B) ..args</span>
+<span>C) args...</span>
+<span>D) args..</span>
+</div>
+</li>
+<li>
+Which method filters array based on condition?<br>
+<div class="mcq-options">
+<span>A) map()</span>
+<span>B) filter()</span>
+<span>C) reduce()</span>
+<span>D) forEach()</span>
+</div>
+</li>
+<li>
+Which method returns true if any element satisfies condition?<br>
+<div class="mcq-options">
+<span>A) some()</span>
+<span>B) every()</span>
+<span>C) find()</span>
+<span>D) map()</span>
+</div>
+</li>
+<li>
+Which method returns true if all elements satisfy condition?<br>
+<div class="mcq-options">
+<span>A) some()</span>
+<span>B) every()</span>
+<span>C) map()</span>
+<span>D) filter()</span>
+</div>
+</li>
+<li>
+Which method returns first matching element?<br>
+<div class="mcq-options">
+<span>A) find()</span>
+<span>B) findIndex()</span>
+<span>C) filter()</span>
+<span>D) map()</span>
+</div>
+</li>
+<li>
+Which method converts object to array of keys?<br>
+<div class="mcq-options">
+<span>A) Object.keys()</span>
+<span>B) Object.values()</span>
+<span>C) Object.entries()</span>
+<span>D) all of above</span>
+</div>
+</li>
+<li>
+Which method converts object to array of values?<br>
+<div class="mcq-options">
+<span>A) Object.keys()</span>
+<span>B) Object.values()</span>
+<span>C) Object.entries()</span>
+<span>D) all of above</span>
+</div>
+</li>
+<li>
+Which method converts object to array of [key, value] pairs?<br>
+<div class="mcq-options">
+<span>A) Object.keys()</span>
+<span>B) Object.values()</span>
+<span>C) Object.entries()</span>
+<span>D) all of above</span>
+</div>
+</li>
+<li>
+Set stores:<br>
+<div class="mcq-options">
+<span>A) unique values</span>
+<span>B) duplicate values</span>
+<span>C) key-value pairs</span>
+<span>D) objects</span>
+</div>
+</li>
+<li>
+Map stores:<br>
+<div class="mcq-options">
+<span>A) unique values</span>
+<span>B) key-value pairs</span>
+<span>C) duplicate keys</span>
+<span>D) objects</span>
+</div>
+</li>
+<li>
+Which method sorts array?<br>
+<div class="mcq-options">
+<span>A) sort()</span>
+<span>B) order()</span>
+<span>C) arrange()</span>
+<span>D) map()</span>
+</div>
+</li>
+<li>
+Which operator is used for ternary operation?<br>
+<div class="mcq-options">
+<span>A) ? :</span>
+<span>B) ??</span>
+<span>C) &&</span>
+<span>D) ||</span>
+</div>
+</li>
+<li>
+Which loop iterates directly over array values?<br>
+<div class="mcq-options">
+<span>A) for</span>
+<span>B) for..in</span>
+<span>C) for..of</span>
+<span>D) while</span>
+</div>
+</li>
+<li>
+Which method combines map and flattening?<br>
+<div class="mcq-options">
+<span>A) flatMap()</span>
+<span>B) map()</span>
+<span>C) reduce()</span>
+<span>D) filter()</span>
+</div>
+</li>
+<li>
+Which operator assigns default if null or undefined?<br>
+<div class="mcq-options">
+<span>A) ||</span>
+<span>B) ??</span>
+<span>C) &&</span>
+<span>D) ?.</span>
+</div>
+</li>
+<li>
+Which method does not modify original array?<br>
+<div class="mcq-options">
+<span>A) map()</span>
+<span>B) push()</span>
+<span>C) splice()</span>
+<span>D) sort()</span>
+</div>
+</li>
+</ol>
+</div>
+
+<!-- ================= SECTION B: THEORY (25) ================= -->
+<div class="section">
+<h2>SECTION B — Theory Questions (25)</h2>
+<ol>
+<li>Explain differences between var, let, and const with examples.</li>
+<li>What are primitive and non-primitive data types?</li>
+<li>Explain if-else and switch-case with examples.</li>
+<li>Difference between for, for..in, and for..of loops.</li>
+<li>Explain string methods: includes(), slice(), substring(), split().</li>
+<li>Explain array methods: map(), filter(), reduce(), some(), every(), find(), findIndex(), sort().</li>
+<li>Explain object methods: Object.keys(), Object.values(), Object.entries().</li>
+<li>Explain spread and rest operators with examples.</li>
+<li>Explain functions: declarations, expressions, arrow functions.</li>
+<li>What is a Set and how does it differ from an Array?</li>
+<li>Explain Map and how it differs from Object.</li>
+<li>Explain nullish coalescing operator with examples.</li>
+<li>Explain optional chaining operator with examples.</li>
+<li>What is ternary operator and short-circuit operator in JS?</li>
+<li>Explain differences between map, filter, and reduce with examples.</li>
+<li>What is the difference between flat() and flatMap()?</li>
+<li>Explain difference between forEach and map.</li>
+<li>Explain how find and findIndex differ in usage.</li>
+<li>Explain short-circuit evaluation with examples using || and &&.</li>
+<li>How to merge arrays using spread operator?</li>
+<li>Explain how to destructure arrays and objects.</li>
+<li>Explain differences between == and ===.</li>
+<li>What are common use cases of sets and maps?</li>
+<li>Explain default parameters in functions.</li>
+<li>Explain rest parameters with examples.</li>
+</ol>
+</div>
+
+<!-- ================= SECTION C: CODING (20) ================= -->
+<div class="section">
+<h2>SECTION C — Coding / Problem Solving (20)</h2>
+<ol>
+<li>Write a function to check if a number is even or odd.</li>
+<li>Write a function to reverse a string.</li>
+<li>Flatten a nested array using reduce().</li>
+<li>Remove duplicates from an array using Set.</li>
+<li>Write a function that returns the largest number in an array.</li>
+<li>Use map() to square all numbers in an array.</li>
+<li>Use filter() to return all even numbers in an array.</li>
+<li>Use reduce() to find sum of all numbers in an array.</li>
+<li>Use find() to get first number greater than 10 in an array.</li>
+<li>Use findIndex() to get index of first negative number.</li>
+<li>Sort an array of numbers in ascending order.</li>
+<li>Use flatMap() to flatten nested array of arrays.</li>
+<li>Create an object and print all keys using Object.keys().</li>
+<li>Create an array of objects and get all values of a key using map().</li>
+<li>Write a function using rest parameters to sum all arguments.</li>
+<li>Write a function using optional chaining to safely access nested properties.</li>
+<li>Check if a string is a palindrome.</li>
+<li>Use short-circuit operator to assign default value if variable is null/undefined.</li>
+<li>Write a function using ternary operator to check voting eligibility.</li>
+<li>Merge two arrays using spread operator.</li>
+</ol>
+</div>
+
+</body>
+</html>
